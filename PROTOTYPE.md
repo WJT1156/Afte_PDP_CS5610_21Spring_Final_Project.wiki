@@ -3,7 +3,7 @@ The API we used is OMDBAPI. We create two methods for searching by title or IMDB
 **Parameter**|**Default Value**|**Description**
 --|:--:|--:
 i|/<empty/>|A valid IMDb ID (e.g. tt1285016)
-t|/<'empty/>|Movie title to search for.
+t|\<empty/>|Movie title to search for.
 ## Search Criteria
 Valid title or IMDB_id of the movie.
 ## Summary Result
